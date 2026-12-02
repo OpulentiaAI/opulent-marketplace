@@ -1,0 +1,16 @@
+{
+  "name": "vercel-mcp-only",
+  "displayName": "Vercel (MCP only)",
+  "description": "Connect to Vercel's official MCP server with your own OAuth authorization. MCP only: includes no skills and does not replace the full Vercel plugin. Tools can manage projects and deployments; review access before authorizing.",
+  "homepage": "https://vercel.com/docs/mcp/vercel-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "Cloud & Infrastructure",
+    "MCP only"
+  ],
+  "mcpServers": {
+    "vercel-mcp-only": {
+      "url": "https://mcp.vercel.com"
+    }
+  }
+}

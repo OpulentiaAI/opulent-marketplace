@@ -36,6 +36,21 @@ remote Opulent reads it from changes.
 
 ## Contributing
 
+### Vercel offerings
+
+`vercel` is the full Vercel plugin, including its skills. `vercel-mcp-only`
+(**Vercel (MCP only)**) is a separate offering with no skills or dependencies,
+connecting only to the official `https://mcp.vercel.com` endpoint using the
+installing user's OAuth authorization. It does not upgrade or replace `vercel`.
+Vercel's tools can change projects and deployments; review access before consent.
+
+The MCP-only bundle can fit consumers that refuse the larger full plugin without
+weakening their size limits. Publishing the listing does not repin any consumer,
+authorize an account, or establish a working connection. Consumer adoption needs
+its own reviewed pin change and connection validation; in particular, this listing
+does not fix OAuth callback failures. See [Vercel's MCP documentation](https://vercel.com/docs/mcp/vercel-mcp)
+for client requirements and authorization.
+
 See [`.agents/skills/adding-a-plugin/SKILL.md`](.agents/skills/adding-a-plugin/SKILL.md).
 
 ## License
