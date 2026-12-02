@@ -6333,6 +6333,36 @@
    ]
   },
   {
+   "name": "vercel-mcp-only",
+   "displayName": "Vercel (MCP only)",
+   "description": "Connect to Vercel's official MCP server with your own OAuth authorization. MCP only: includes no skills and does not replace the full Vercel plugin. Tools can manage projects and deployments; review access before authorizing.",
+   "category": "Cloud & Infrastructure",
+   "keywords": [
+    "Cloud & Infrastructure",
+    "MCP only"
+   ],
+   "path": "plugins/vercel-mcp-only",
+   "manifestPath": ".opulent-plugin/plugin.json",
+   "homepage": "https://vercel.com/docs/mcp/vercel-mcp",
+   "dependencies": [],
+   "mcpServers": [
+    "vercel-mcp-only"
+   ],
+   "logo": {
+    "path": "logo.svg",
+    "mediaType": "image/svg+xml",
+    "bytes": 169,
+    "sha256": "565f40e56abbd9c9f31e113c45e90ce456cc112d4811f2f49d1d5041fe501b7c"
+   },
+   "fileCount": 2,
+   "bytes": 721,
+   "contentHash": "sha256:27319123e759bee3ab70b95e1dd9b73d30b9be46f5d3c4f1844143bd15c3f1ec",
+   "bundle": "catalog/bundles/vercel-mcp-only.json",
+   "legacyIdentities": [
+    "github.com/cognitionai/devin-marketplace/plugins/vercel-mcp-only"
+   ]
+  },
+  {
    "name": "webull",
    "displayName": "Webull",
    "description": "Webull's hosted MCP server: view accounts, positions, orders, watchlists and market data.",
